@@ -439,6 +439,24 @@
       "version": "1.6.0"
     },
     {
+      "id": "jinghan.genesis",
+      "name": {
+        "zh-CN": "破甲 · Genesis 精简版",
+        "default": "Genesis Lite"
+      },
+      "description": {
+        "zh-CN": "只做一件事：把三档提示词纯文本写进 Nox 独立片段。无工具、无重试、无日志。",
+        "default": "Only injects three prompt tiers as plain text into a Nox prompt fragment. No tools, retries or logs."
+      },
+      "author": "jinghan",
+      "repository": "https://github.com/zycnbnbnbb/operit-genesis",
+      "license": "MIT",
+      "version": "2.0.0",
+      "published_at": "2026-11-28T09:25:45Z",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.genesis_2.0.0.zip",
+      "icon": "shield"
+    },
+    {
       "id": "wxichen.guizang-design",
       "name": {
         "default": "Guizang Design",
@@ -462,26 +480,25 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.0.0.zip"
     },
     {
-      "id": "jieapi.magpie-gateway",
+      "id": "jieapi.github",
       "name": {
-        "default": "Magpie Gateway",
-        "zh-CN": "Magpie 网关"
+        "default": "GitHub",
+        "zh-CN": "GitHub"
       },
       "description": {
-        "default": "Runs the magpie gateway (usemagpie.ai) inside the container, registers it as an OpenAI-compatible provider, and opens magpie's own web console for providers, models and routing.",
-        "zh-CN": "在容器内运行 magpie（usemagpie.ai）网关，自动注册为 OpenAI 兼容提供商，并提供 magpie 自带网页控制台，用来添加订阅 / API Key、选择模型与路由。"
+        "default": "Browse and act on pull requests, issues and Actions runs of the current workspace repository with the gh CLI.",
+        "zh-CN": "在当前工作区仓库上查看与处理 Pull request、Issue 与 Actions 运行，数据由容器内 gh CLI 提供。"
       },
       "author": "jieapi",
       "repository": "https://github.com/jieapi/aicode-plugins",
-      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/magpie-gateway/icons/icon.png",
+      "homepage": "https://github.com/jieapi/aicode-plugins",
       "license": "MIT",
       "tags": [
-        "provider",
         "tool",
-        "ui"
+        "integration"
       ],
-      "version": "0.1.1",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.magpie-gateway_0.1.1.zip"
+      "version": "0.1.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.github_0.1.0.zip"
     },
     {
       "id": "vanta.niang",
