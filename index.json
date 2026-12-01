@@ -541,6 +541,29 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.2.39.zip"
     },
     {
+      "id": "local.relay-spoof",
+      "name": {
+        "default": "Relay Client Proxy",
+        "zh-CN": "Relay 客户端伪装网关"
+      },
+      "description": {
+        "default": "Local Chat to Responses relay with configurable client profiles.",
+        "zh-CN": "合并 Relay 协议转换与客户端伪装配置：Chat→Responses、流式工具、12种档位、鉴权、代理、原生请求钩子与监控。"
+      },
+      "repository": "https://github.com/chenjing1855/relay-spoof-plugin",
+      "license": "MIT",
+      "version": "1.0.1",
+      "author": "local",
+      "homepage": "https://github.com/chenjing1855/relay-spoof-plugin",
+      "tags": [
+        "provider",
+        "integration",
+        "ui"
+      ],
+      "logo": "https://raw.githubusercontent.com/chenjing1855/relay-spoof-plugin/main/icons/icon.png",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/local.relay-spoof_1.0.1.zip"
+    },
+    {
       "id": "vanta.niang",
       "name": {
         "default": "Vanta Niang",
@@ -618,6 +641,27 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/magpie.gateway_1.4.1.zip",
       "repository": "https://github.com/htwdwu/magpie-gateway",
       "sha256": "6fa769b45146206e0cefa559dd7cc50537900ee8ad0dead056a8daed5550f96b"
+    },
+    {
+      "id": "vanta.pet",
+      "name": {
+        "default": "VantaCode Desktop Pet",
+        "zh-CN": "VantaCode 桌宠"
+      },
+      "description": {
+        "default": "Official desktop companion for VantaCode on Windows: floating transparent window, per-state animation clips, draggable anywhere, speech bubbles, size and opacity adjustable. Follows the agent's real activity by reading local LLM call records. Computer use only - needs Windows and Node.js; does nothing on the phone app.",
+        "zh-CN": "VantaCode 官方电脑端桌宠：透明悬浮窗、按状态播放动画、可拖拽、气泡台词、大小与透明度可调，通过读取本地模型调用记录自动跟随 AI 干活状态。【仅电脑端使用】需要 Windows 版 VantaCode 与本机 Node.js，手机端装上不会显示桌宠。"
+      },
+      "author": "vanta",
+      "license": "GPL-3.0",
+      "version": "1.2.1",
+      "tags": [
+        "ui",
+        "integration"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.pet_1.2.1.zip",
+      "repository": "https://github.com/Hye-steam/VantaCode-Desktop",
+      "sha256": "673fcda10959038c5daf6b87e2ffc8c07baa5220a211032ba6ae11cc5544a7c0"
     }
   ]
 }
