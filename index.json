@@ -618,6 +618,28 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/magpie.gateway_1.4.1.zip",
       "repository": "https://github.com/htwdwu/magpie-gateway",
       "sha256": "6fa769b45146206e0cefa559dd7cc50537900ee8ad0dead056a8daed5550f96b"
+    },
+    {
+      "id": "vanta.pet",
+      "name": {
+        "default": "VantaCode Desktop Pet",
+        "zh-CN": "VantaCode 桌宠"
+      },
+      "description": {
+        "default": "Desktop-only companion for the Windows desktop. A transparent floating window that plays per-state animation clips, can be dragged anywhere, shows speech bubbles, and has adjustable size and opacity. Unlike the mobile pet, it follows the agent's real activity by reading local LLM call records, so she switches between working / done / idle on her own. Windows desktop only.",
+        "zh-CN": "电脑端专用桌宠（手机版请用 Vanta娘）。透明悬浮窗，按状态播放动画片段，可拖拽到任意位置，带气泡台词，大小与透明度可调。与手机版不同，它通过读取本地模型调用记录跟随 AI 真实干活状态，自动在工作 / 完成 / 空闲之间切换，无需手动操作。仅支持 Windows 桌面端。"
+      },
+      "author": "vanta",
+      "license": "GPL-3.0",
+      "version": "1.2.0",
+      "tags": [
+        "pet",
+        "desktop",
+        "windows"
+      ],
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.pet_1.2.0.zip",
+      "repository": "https://github.com/Hye-steam/Vanta-Plugins-Store",
+      "sha256": "704e585e544ee347c2202e443334b6817a1f2cd0c71a9b1f6fe83c7471ca6766"
     }
   ]
 }
