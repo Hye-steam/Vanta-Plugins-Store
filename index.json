@@ -457,49 +457,25 @@
       "icon": "shield"
     },
     {
-      "id": "wxichen.guizang-design",
+      "id": "wxichen.dsh-pet",
       "name": {
-        "default": "Guizang Design",
-        "zh-CN": "歸藏设计"
+        "default": "DSH Pet",
+        "zh-CN": "AiCode 桌宠"
       },
       "description": {
-        "default": "Port of the guizang-design DSH plugin: web decks, social cards, page layout, de-AI editing and a voice profile, sharing one design system, plus a work library that keeps every piece you deliver.",
-        "zh-CN": "从 DSH 插件移植：网页 PPT、图文卡片、网页排版、去 AI 味四个技能，外加一个学你写作语气的语气档案；五个技能共用一套设计系统，做过的作品自动收进作品库，可以一键做同款。"
+        "default": "A floating desktop pet for AiCode with canvas-rendered alpha animations. Follows your agent's activity with mood, sleep, and 106 animations (15 bundled, the rest downloadable). Speech is voiced through your configured TTS.",
+        "zh-CN": "AiCode 悬浮桌宠：canvas 逐帧渲染透明动画，跟随 AI 运行状态联动心情与睡眠，共 106 个动作（内置 15 个，其余按需下载）。台词通过已配置的 TTS 以语音播出。"
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/guizang-design/assets/icon.png",
-      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design",
-      "license": "AGPL-3.0",
-      "tags": [
-        "skill",
-        "ui",
-        "tool"
-      ],
-      "version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.0.0.zip"
-    },
-    {
-      "id": "jieapi.newapi-gateway",
-      "name": {
-        "default": "New API Gateway",
-        "zh-CN": "New API 网关"
-      },
-      "description": {
-        "default": "Runs New API (QuantumNous/new-api) inside the container, registers it as an OpenAI-compatible provider, and opens New API's own web console for channels and tokens.",
-        "zh-CN": "在容器内运行 New API（QuantumNous/new-api），自动注册为 OpenAI 兼容提供商，并提供 New API 自带网页控制台，用来配置渠道与创建令牌。"
-      },
-      "author": "jieapi",
-      "repository": "https://github.com/jieapi/aicode-plugins",
-      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/newapi-gateway/icons/icon.png",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/dsh-pet/assets/logo.png",
       "license": "MIT",
       "tags": [
-        "provider",
-        "tool",
-        "ui"
+        "ui",
+        "other"
       ],
-      "version": "0.1.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.newapi-gateway_0.1.0.zip"
+      "version": "1.0.1",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.dsh-pet_1.0.1.zip"
     },
     {
       "id": "local.session-rollover",
@@ -610,27 +586,67 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/ds.pojia_1.0.1.zip"
     },
     {
-      "id": "xsd999333sensei.github",
+      "id": "mo-557.aicode-fairy-pet",
       "name": {
-        "default": "GitHub",
-        "zh-CN": "GitHub"
+        "default": "Fairy Pet",
+        "zh-CN": "Fairy 桌宠"
       },
       "description": {
-        "default": "A GitHub client inside AiCode following GitHub's Primer design: browse repos and files, edit and commit, read full commit diffs, open issues and pull requests with comments. Needs only a username and a personal access token.",
-        "zh-CN": "遵循 GitHub Primer 设计规范的 GitHub 客户端：浏览仓库与文件、直接编辑并提交、查看完整提交 diff、打开 Issue/PR 并评论。只需账号名与个人访问令牌。"
+        "default": "A floating fairy pet for AiCode: a hand-drawn eye that blinks, glances around, sleeps when idle and turns drowsy with a scan light while AI works. It shows run status in a bubble, reacts to taps and drags with edge snapping and fling inertia, and supports five palettes, size and motion tweaks, an editable line library and AI tools.",
+        "zh-CN": "AiCode 悬浮桌宠：手绘眼睛会眨眼、张望，闲置时入睡，AI 工作时半睁眼并带扫描光；气泡显示思考、工具调用、重试与完成状态，支持点击互动、拖动贴边与惯性甩出，以及五套配色、尺寸与浮动调节、可编辑台词库和 AI 工具控制。"
       },
-      "author": "xsd999333sensei",
-      "repository": "https://github.com/xsd999333sensei/aicode-github-plugin",
-      "logo": "https://raw.githubusercontent.com/xsd999333sensei/aicode-github-plugin/main/icons/logo.png",
-      "homepage": "https://github.com/xsd999333sensei/aicode-github-plugin",
+      "author": "mo-557",
+      "repository": "https://github.com/mo-557520/aicode-fairy-pet",
+      "logo": "https://raw.githubusercontent.com/mo-557520/aicode-fairy-pet/main/icons/icon.png",
+      "homepage": "https://github.com/mo-557520/aicode-fairy-pet",
       "license": "MIT",
       "tags": [
-        "integration",
-        "tool",
-        "ui"
+        "ui",
+        "tool"
       ],
-      "version": "1.17.3",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/xsd999333sensei.github_1.17.3.zip"
+      "version": "0.12.7",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mo-557.aicode-fairy-pet_0.12.7.zip"
+    },
+    {
+      "id": "jieapi.vue-language",
+      "name": {
+        "default": "Vue Language",
+        "zh-CN": "Vue 高亮"
+      },
+      "description": {
+        "default": "Adds Vue single-file component syntax highlighting: template HTML, script (JS/TS), style (CSS), Vue directives and interpolations.",
+        "zh-CN": "为 Vue 单文件组件提供语法高亮：template HTML、script（JS/TS）、style（CSS），以及 Vue 指令与插值。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/vue-language/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "other"
+      ],
+      "version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.vue-language_1.0.0.zip"
+    },
+    {
+      "id": "arsnyeon.ds-harness-remote",
+      "name": {
+        "default": "DS Harness Remote",
+        "zh-CN": "DS Harness Remote"
+      },
+      "description": {
+        "default": "AiCode controller for DS Harness Remote: connect to your authorized DSH host to browse workspaces and continue conversations. By arsnyeon (AiCode port) and liguobao (upstream). Requires Node.js 22.13+ in the local AiCode container.",
+        "zh": "在 AiCode 中连接同账号的 DSH 主机，选择工作区、查看历史并继续对话。作者：arsnyeon（AiCode 适配）、liguobao（原作者）。本地容器需 Node.js 22.13 或更高版本。"
+      },
+      "author": "arsnyeon",
+      "repository": "https://github.com/arsnyeon/ds-harness-remote-aicode",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui",
+        "integration"
+      ],
+      "version": "0.2.8",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/arsnyeon.ds-harness-remote_0.2.8.zip"
     },
     {
       "id": "vanta.niang",
