@@ -16,7 +16,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/bigorange.github-mcp_1.5.2.zip",
       "repository": "https://github.com/bigorange/nox-github-mcp",
-      "version": "1.5.2"
+      "version": "1.5.2",
+      "downloads": 2
     },
     {
       "author": "caudi",
@@ -33,7 +34,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/caudi.core_1.0.0.zip",
       "repository": "https://github.com/caudi/core",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "downloads": 0
     },
     {
       "author": "community",
@@ -49,7 +51,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/community.demo-kit_1.2.0.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.2.0"
+      "version": "1.2.0",
+      "downloads": 0
     },
     {
       "author": "community",
@@ -66,7 +69,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/community.dev-tools_1.1.1.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.1.1"
+      "version": "1.1.1",
+      "downloads": 0
     },
     {
       "author": "community",
@@ -83,7 +87,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/community.inpage-translator_2.1.0.zip",
       "repository": "https://github.com/7gzgn/dsh-inpage-translator",
-      "version": "2.1.0"
+      "version": "2.1.0",
+      "downloads": 0
     },
     {
       "author": "community",
@@ -100,7 +105,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/community.modef_0.9.1.zip",
       "repository": "https://github.com/Magiczerowxy/dsh-modef",
-      "version": "0.9.1"
+      "version": "0.9.1",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -116,7 +122,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/demo.background-approval_1.1.1.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.1.1"
+      "version": "1.1.1",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -132,7 +139,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/demo.capabilities_1.0.0.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -149,7 +157,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/demo.chat-bridge_1.2.0.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.2.0"
+      "version": "1.2.0",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -165,7 +174,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/demo.gallery_1.1.0.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.1.0"
+      "version": "1.1.0",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -182,7 +192,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/demo.memory_1.0.1.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.0.1"
+      "version": "1.0.1",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -198,7 +209,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/demo.provider_1.0.2.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.0.2"
+      "version": "1.0.2",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -215,7 +227,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/demo.ssh-manager_1.1.4.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.1.4"
+      "version": "1.1.4",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -232,7 +245,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.dafeiyu-pet_2.9.1.zip",
       "repository": "https://github.com/jinghan/dafeiyu-pet",
-      "version": "2.9.1"
+      "version": "2.9.1",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -249,7 +263,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.env-deps_1.1.0.zip",
       "repository": "https://github.com/jinghan/env-deps-nox",
-      "version": "1.1.0"
+      "version": "1.1.0",
+      "downloads": 3
     },
     {
       "author": "jinghan",
@@ -266,7 +281,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.han_3.0.0.zip",
       "repository": "https://github.com/jinghan/han-nox",
-      "version": "3.0.0"
+      "version": "3.0.0",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -283,7 +299,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.spoof-proxy_1.1.0.zip",
       "repository": "https://github.com/jinghan/spoof-proxy",
-      "version": "1.1.0"
+      "version": "1.1.0",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -300,7 +317,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.subagents-pack_1.1.1.zip",
       "repository": "https://github.com/jinghan/subagents-pack-nox",
-      "version": "1.1.1"
+      "version": "1.1.1",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -317,7 +335,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.toolbox_1.1.8.zip",
       "repository": "https://github.com/ADWMC/helm-d",
-      "version": "1.1.8"
+      "version": "1.1.8",
+      "downloads": 0
     },
     {
       "author": "liulei92",
@@ -334,7 +353,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/liulei92.gpt-gateway_1.0.1.zip",
       "repository": "https://github.com/lza6/Chat-AI-APP-2api",
-      "version": "1.0.1"
+      "version": "1.0.1",
+      "downloads": 0
     },
     {
       "author": "moss",
@@ -351,7 +371,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/moss.armor-deepseek_1.1.1.zip",
       "repository": "https://github.com/moss/armor-deepseek",
-      "version": "1.1.1"
+      "version": "1.1.1",
+      "downloads": 0
     },
     {
       "author": "raccoon",
@@ -367,7 +388,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/raccoon.gateway_1.0.1.zip",
       "repository": "https://github.com/raccoon-gateway/raccoon-gateway-plugin",
-      "version": "1.0.1"
+      "version": "1.0.1",
+      "downloads": 0
     },
     {
       "author": "yyds0399",
@@ -384,7 +406,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/%E4%B8%80%E6%9D%9F%E6%8C%BD%E9%A3%8E.header-disguise_1.4.1.zip",
       "repository": "https://github.com/yintaozhou1/header-disguise",
-      "version": "1.4.1"
+      "version": "1.4.1",
+      "downloads": 4
     },
     {
       "author": "yyds0399",
@@ -401,7 +424,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/%E4%B8%80%E6%9D%9F%E6%8C%BD%E9%A3%8E.pojia-gateway_1.0.0.zip",
       "repository": "https://github.com/xzyy03/pojia2api-android",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "downloads": 0
     },
     {
       "author": "一束挽风",
@@ -419,7 +443,8 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/%E4%B8%80%E6%9D%9F%E6%8C%BD%E9%A3%8E.turn-guard_2.1.0.zip",
       "published_at": "2026-11-27T18:49:37Z",
       "repository": "https://github.com/demo/nox-turn-guard",
-      "version": "2.1.0"
+      "version": "2.1.0",
+      "downloads": 0
     },
     {
       "author": "yyds0399",
@@ -436,7 +461,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/%E4%B8%80%E6%9D%9F%E6%8C%BD%E9%A3%8E.wb-gateway_1.6.0.zip",
       "repository": "https://github.com/yintaozhou1/wb2api_android",
-      "version": "1.6.0"
+      "version": "1.6.0",
+      "downloads": 0
     },
     {
       "id": "jinghan.genesis",
@@ -454,28 +480,31 @@
       "version": "2.0.0",
       "published_at": "2026-11-28T09:25:45Z",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.genesis_2.0.0.zip",
-      "icon": "shield"
+      "icon": "shield",
+      "downloads": 0
     },
     {
-      "id": "wxichen.dsh-pet",
+      "id": "wxichen.guizang-design",
       "name": {
-        "default": "DSH Pet",
-        "zh-CN": "AiCode 桌宠"
+        "default": "Design Studio",
+        "zh-CN": "设计工坊"
       },
       "description": {
-        "default": "A floating desktop pet for AiCode with canvas-rendered alpha animations. Follows your agent's activity with mood, sleep, and 106 animations (15 bundled, the rest downloadable). Speech is voiced through your configured TTS.",
-        "zh-CN": "AiCode 悬浮桌宠：canvas 逐帧渲染透明动画，跟随 AI 运行状态联动心情与睡眠，共 106 个动作（内置 15 个，其余按需下载）。台词通过已配置的 TTS 以语音播出。"
+        "default": "Port of the guizang-design DSH plugin: web decks, social cards, page layout, de-AI editing and a voice profile, sharing one design system, plus a work library that keeps every piece you deliver.",
+        "zh-CN": "从 DSH 插件移植：网页 PPT、图文卡片、网页排版、去 AI 味四个技能，外加一个学你写作语气的语气档案；五个技能共用一套设计系统，做过的作品自动收进作品库，可以一键做同款。"
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
-      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/dsh-pet/assets/logo.png",
-      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/guizang-design/assets/icon.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design",
+      "license": "AGPL-3.0-only",
       "tags": [
+        "skill",
         "ui",
-        "other"
+        "tool"
       ],
-      "version": "1.0.1",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.dsh-pet_1.0.1.zip"
+      "version": "1.1.3",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.3.zip"
     },
     {
       "id": "local.session-rollover",
@@ -527,11 +556,11 @@
         "zh-CN": "星池专用插件"
       },
       "description": {
-        "default": "By 秋天 (Qiutian). Xingchi Chat-to-Responses gateway with configurable client headers.",
-        "zh-CN": "作者：秋天。星池 Responses 专用网关：Chat 协议转换、客户端请求头档位、并行工具映射、历史折叠、加密配置和请求监控。默认本地端口8791。"
+        "default": "By 秋天 (Qiutian). Xingchi gateway with automatic port fallback and encrypted configuration.",
+        "zh-CN": "作者：秋天。星池 Responses 专用网关：Chat 协议转换、客户端请求头档位、并行工具映射、历史折叠、加密配置和请求监控。默认端口19861，端口占用自动顺延并保存；提供商连接地址需在设置中核对。"
       },
       "repository": "https://github.com/chenjing1855/xingchi-relay-plugin",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "license": "MIT",
       "author": "qiutian",
       "homepage": "https://github.com/chenjing1855/xingchi-relay-plugin",
@@ -540,7 +569,7 @@
         "integration",
         "ui"
       ],
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/qiutian.xingchi-relay_0.1.3.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/qiutian.xingchi-relay_0.1.4.zip"
     },
     {
       "id": "qiutian.limit-fallback",
@@ -625,6 +654,7 @@
         "other"
       ],
       "version": "1.0.0",
+      "min_plugin_api_version": "1.1.0",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.vue-language_1.0.0.zip"
     },
     {
@@ -634,19 +664,20 @@
         "zh-CN": "DS Harness Remote"
       },
       "description": {
-        "default": "AiCode controller for DS Harness Remote: connect to your authorized DSH host to browse workspaces and continue conversations. By arsnyeon (AiCode port) and liguobao (upstream). Requires Node.js 22.13+ in the local AiCode container.",
-        "zh": "在 AiCode 中连接同账号的 DSH 主机，选择工作区、查看历史并继续对话。作者：arsnyeon（AiCode 适配）、liguobao（原作者）。本地容器需 Node.js 22.13 或更高版本。"
+        "default": "A remote access solution built on the DeepSeek Harness plugin mechanism. Over a low-latency, end-to-end encrypted P2P network it lets you reach DSH, CodeX, Cursor, Claude Code and other workspaces on your own devices from PC, mobile and Web at any time. AiCode port by arsnyeon; original plugin by liguobao (upstream).",
+        "zh": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端和 Web 随时访问本地设备上的 DSH、CodeX、Cursor、Claude Code 等工作区。"
       },
       "author": "arsnyeon",
       "repository": "https://github.com/arsnyeon/ds-harness-remote-aicode",
+      "logo": "https://raw.githubusercontent.com/arsnyeon/ds-harness-remote-aicode/main/icon.png",
       "license": "MIT",
       "tags": [
         "tool",
         "ui",
         "integration"
       ],
-      "version": "0.2.8",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/arsnyeon.ds-harness-remote_0.2.8.zip"
+      "version": "0.3.1",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/arsnyeon.ds-harness-remote_0.3.1.zip"
     },
     {
       "id": "vanta.niang",
