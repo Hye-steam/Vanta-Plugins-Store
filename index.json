@@ -481,7 +481,8 @@
       "version": "1.1.3",
       "published_at": "2026-12-04T13:45:06Z",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.spoof-proxy_1.1.3.zip",
-      "icon": "shield"
+      "icon": "shield",
+      "downloads": 0
     },
     {
       "id": "local.session-rollover",
@@ -592,28 +593,6 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/ds.pojia_1.0.1.zip"
     },
     {
-      "id": "mo-557.aicode-fairy-pet",
-      "name": {
-        "default": "Fairy Pet",
-        "zh-CN": "Fairy 桌宠"
-      },
-      "description": {
-        "default": "A floating fairy pet for AiCode: a hand-drawn eye that blinks, glances around, sleeps when idle and turns drowsy with a scan light while AI works. It shows run status in a bubble, reacts to taps and drags with edge snapping and fling inertia, and supports five palettes, size and motion tweaks, an editable line library and AI tools.",
-        "zh-CN": "AiCode 悬浮桌宠：手绘眼睛会眨眼、张望，闲置时入睡，AI 工作时半睁眼并带扫描光；气泡显示思考、工具调用、重试与完成状态，支持点击互动、拖动贴边与惯性甩出，以及五套配色、尺寸与浮动调节、可编辑台词库和 AI 工具控制。"
-      },
-      "author": "mo-557",
-      "repository": "https://github.com/mo-557520/aicode-fairy-pet",
-      "logo": "https://raw.githubusercontent.com/mo-557520/aicode-fairy-pet/main/icons/icon.png",
-      "homepage": "https://github.com/mo-557520/aicode-fairy-pet",
-      "license": "MIT",
-      "tags": [
-        "ui",
-        "tool"
-      ],
-      "version": "0.12.7",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mo-557.aicode-fairy-pet_0.12.7.zip"
-    },
-    {
       "id": "jieapi.vue-language",
       "name": {
         "default": "Vue Language",
@@ -664,8 +643,8 @@
         "zh-CN": "云取网盘"
       },
       "description": {
-        "default": "Give the AI netdisk hands: resolve share links from Quark, UC, Xunlei, 123pan, 115, 139, GuangYa, Lanzou and Baidu, download into the working environment, and upload local files back. SMS-code and password logins included. Protocol layer is an independent TypeScript implementation based on YunGet (AGPL-3.0); UI follows the AiCode plugin design system.",
-        "zh-CN": "让 AI 直接操作网盘：解析夸克、UC、迅雷、123、115、139、光鸭、蓝奏云与百度的分享链接，把文件高速下载到当前环境，也能把本地文件上传回网盘。支持短信验证码与账号密码登录。协议层参考 YunGet（AGPL-3.0）独立用 TypeScript 实现，界面遵循 AiCode 插件设计系统。"
+        "default": "Give the AI netdisk hands: resolve share links from Quark, UC, Xunlei, 123pan, 115, 139, GuangYa, Lanzou and Baidu, download into the working environment, upload local files back, and manage the drive itself - create folders, rename, move, delete, create share links and save other people's shares. SMS-code and password logins included. Protocol layer is an independent TypeScript implementation based on YunGet (AGPL-3.0); UI follows the AiCode plugin design system.",
+        "zh-CN": "让 AI 直接操作网盘：解析夸克、UC、迅雷、123、115、139、光鸭、蓝奏云与百度的分享链接，把文件高速下载到当前环境，把本地文件上传回网盘，还能建文件夹、改名、移动、删除、建分享与转存别人的分享。支持短信验证码与账号密码登录。协议层参考 YunGet（AGPL-3.0）独立用 TypeScript 实现，界面遵循 AiCode 插件设计系统。"
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
@@ -676,9 +655,9 @@
         "tool",
         "integration"
       ],
-      "version": "1.4.0",
+      "version": "1.6.0",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.yunget_1.4.0.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.yunget_1.6.0.zip"
     },
     {
       "id": "vanta.niang",
