@@ -633,9 +633,9 @@
         "ui",
         "integration"
       ],
-      "version": "0.3.5",
+      "version": "0.3.6",
       "min_plugin_api_version": "1.1.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/arsnyeon.ds-harness-remote_0.3.5.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/arsnyeon.ds-harness-remote_0.3.6.zip"
     },
     {
       "id": "wxichen.yunget",
