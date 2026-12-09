@@ -714,14 +714,15 @@
       },
       "author": "aiverse",
       "repository": "https://github.com/yhdmgf/aiverse-plugins",
+      "logo": "https://raw.githubusercontent.com/yhdmgf/aiverse-plugins/main/aiverse.qq-bot/logo.png",
       "license": "MIT",
       "tags": [
         "integration",
         "tool"
       ],
-      "version": "0.2.0",
+      "version": "0.2.2",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.qq-bot_0.2.0.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.qq-bot_0.2.2.zip"
     },
     {
       "id": "vanta.niang",
