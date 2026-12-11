@@ -319,6 +319,27 @@
       "icon": "users"
     },
     {
+      "id": "wxichen.dsh-pet",
+      "name": {
+        "default": "DSH Pet",
+        "zh-CN": "AiCode 桌宠"
+      },
+      "description": {
+        "default": "A floating desktop pet for AiCode: alpha animations that follow agent activity with mood and sleep, 106 clips. Shows work-status text, and speaks model-written lines via TTS or an MCP voice tool.",
+        "zh-CN": "AiCode 悬浮桌宠：透明动画跟随 AI 运行状态联动心情与睡眠，106 个动作（内置 15 个）。可在头顶或脚底显示工作状态文字，台词由模型生成并经 TTS 或 MCP 语音朗读。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/dsh-pet/assets/logo.png",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "other"
+      ],
+      "version": "1.5.7",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.dsh-pet_1.5.7.zip"
+    },
+    {
       "id": "local.session-rollover",
       "name": {
         "zh-CN": "会话自动续接",
@@ -513,26 +534,26 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/plan.planfirst_1.1.1.zip"
     },
     {
-      "id": "wxichen.imbridge",
+      "id": "aiverse.qq-bot",
       "name": {
-        "default": "QQ / WeChat Bridge",
-        "zh-CN": "QQ / 微信桥接"
+        "default": "QQ Bot Bridge",
+        "zh-CN": "QQ 机器人"
       },
       "description": {
-        "default": "Turn QQ and WeChat into AiCode channels: message the bot and it runs the task, sends the result back, and moves images and files both ways. Both support several bot accounts at once, each pinnable to one session.",
-        "zh-CN": "把 QQ 与微信接成 AiCode 的入口：私聊发消息即可执行任务，结果回传，图片与文件双向收发。QQ 与微信都能同时挂多个账号，每个账号可固定到一个会话。"
+        "default": "Turn Tencent's official QQ bot into an AI chat companion and remote driver: chat by default with swappable personas, or prefix /agent to run real tasks in an AiVerse session. QR-code binding, per-chat sessions, image handling, and result push-back when a run finishes.",
+        "zh-CN": "把腾讯官方 QQ 机器人变成陪聊入口：默认聊天，聊天内容写进 App 里的真实会话，随时能翻能接话。支持人格切换（内置大肥鱼口吻）、扫码绑定、图片收发与识图，任务跑完会把结果补发回 QQ。"
       },
-      "author": "wxichen",
-      "repository": "https://github.com/wxichen/aicode-plugins",
-      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/imbridge/icons/icon.png",
-      "homepage": "https://github.com/wxichen/aicode-plugins",
+      "author": "aiverse",
+      "repository": "https://github.com/yhdmgf/aiverse-plugins",
+      "logo": "https://raw.githubusercontent.com/yhdmgf/aiverse-plugins/main/aiverse.qq-bot/logo.png",
       "license": "MIT",
       "tags": [
         "integration",
         "tool"
       ],
-      "version": "1.5.3",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.imbridge_1.5.3.zip"
+      "version": "0.4.0",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.qq-bot_0.4.0.zip"
     },
     {
       "id": "larou.toolkit",
