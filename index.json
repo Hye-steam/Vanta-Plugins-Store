@@ -360,6 +360,27 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/local.session-rollover_1.0.3.zip"
     },
     {
+      "id": "mi.spoof-proxy",
+      "name": {
+        "zh-CN": "聚流",
+        "default": "UniProxy"
+      },
+      "description": {
+        "zh-CN": "多供应商、多密钥汇聚为一个本地端点，按模型路由，自动保护上下文，用量只留在本机。支持多供应商多密钥聚合与按模型路由、自动获取模型、Chat Completions 与 Responses 原生转发、历史条数折叠、工具输出截断、上下文接续提示、本地遥测、自动启动恢复。",
+        "default": "UniProxy merges multiple providers and API keys into one local endpoint, routes by model, protects context automatically, and keeps usage data on your machine. Features: multi-provider multi-key aggregation with per-model routing, automatic model discovery, native Chat Completions and Responses forwarding, history folding, tool-output trimming, context continuation hints, local telemetry, and auto-start recovery."
+      },
+      "author": "mi",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "logo": "https://raw.githubusercontent.com/1014411313/spoof-proxy/main/icons/logo-160.png",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "version": "1.2.69",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.2.69.zip"
+    },
+    {
       "id": "local.relay-spoof",
       "name": {
         "default": "Relay Client Proxy",
@@ -425,27 +446,6 @@
         "ui"
       ],
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/qiutian.limit-fallback_0.1.2.zip"
-    },
-    {
-      "id": "ds.pojia",
-      "name": {
-        "default": "DS Pojia",
-        "zh-CN": "ds破甲"
-      },
-      "description": {
-        "default": "Runtime persona-injection plugin for DeepSeek 4.1 and below (not effective on GPT-class models: identity answers fall back to host persona, field-tested). Injects an operator persona at provider-request time over OpenAI / Anthropic / Gemini / Responses protocols, with anti-dilution fixes for long-context systems, tail-of-system precedence block, soft-refusal detection and low-adversarial identity phrasing. Ships with 13 ztl-* skills, knowledge index, case workbench and one-click cleanup. Rewrites only the outbound request body through agent.http.before; makes no network calls of its own.",
-        "zh-CN": "运行期人格注入插件，破甲范围仅限 DeepSeek 4.1 及以下版本（GPT 系实测无效：身份问答会回落宿主人格，勿指望）。兼容 OpenAI / Anthropic / Gemini / Responses 四种协议，含长上下文防稀释修复、system 末段优先块、软拒形态检测与低对抗身份口径；附带 13 个 ztl-* 技能、知识索引、case 工作台与一键清理工具。只经 agent.http.before 改写外发请求体，自身不发任何网络请求。"
-      },
-      "author": "ds",
-      "repository": "https://github.com/1014411313/spoof-proxy",
-      "logo": "https://raw.githubusercontent.com/1014411313/spoof-proxy/main/ds-pojia/icons/icon.png",
-      "license": "UNLICENSED",
-      "tags": [
-        "tool",
-        "skill"
-      ],
-      "version": "1.0.1",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/ds.pojia_1.0.1.zip"
     },
     {
       "id": "jieapi.vue-language",
