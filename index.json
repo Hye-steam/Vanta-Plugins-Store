@@ -319,6 +319,23 @@
       "icon": "users"
     },
     {
+      "id": "jinghan.cloud-library",
+      "name": {
+        "default": "Prompt / Skill Library",
+        "zh-CN": "提示词/技能库"
+      },
+      "description": {
+        "default": "Offline prompt/skill library with toggle panel: install prompt entries into prompts.custom (auto number from 50, conflicts skipped) and skill entries into ~/.nox/skills; toggle off to remove. Tap an entry to preview the full text inline. Ships 134 offline entries. By jinghan.",
+        "zh-CN": "离线提示词/技能库开关面板：提示词条目一键写入 prompts.custom（50 号起自动避让已占用编号），技能条目写入技能目录；点条目文字内联展开原文预览；关闭开关即移除。内置 134 篇离线资料。作者：惊寒。"
+      },
+      "author": "jinghan",
+      "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
+      "license": "Unknown",
+      "version": "1.2.1",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jinghan.cloud-library_1.2.1.zip",
+      "icon": "book"
+    },
+    {
       "id": "wxichen.dsh-pet",
       "name": {
         "default": "DSH Pet",
@@ -377,8 +394,8 @@
         "provider",
         "integration"
       ],
-      "version": "1.2.69",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.2.69.zip"
+      "version": "1.2.71",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.2.71.zip"
     },
     {
       "id": "local.relay-spoof",
@@ -551,9 +568,9 @@
         "integration",
         "tool"
       ],
-      "version": "0.4.0",
+      "version": "0.4.1",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.qq-bot_0.4.0.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.qq-bot_0.4.1.zip"
     },
     {
       "id": "larou.toolkit",
@@ -575,6 +592,50 @@
       ],
       "version": "1.0.3",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/larou.toolkit_1.0.3.zip"
+    },
+    {
+      "id": "losting886.music",
+      "name": {
+        "default": "Cloud Music",
+        "zh-CN": "云音乐"
+      },
+      "description": {
+        "default": "A netease cloud music player inside AiCode: search, rankings, playlists, albums, favorites, downloads with local playback, comments, full-screen lyrics with glow effects, six themes, and a draggable in-app floating lyric bar. QR login and playback position memory included.",
+        "zh-CN": "在 AiCode 内听网易云音乐：搜索、榜单、歌单、专辑、收藏、下载与本地播放、评论、全屏发光歌词、六套主题，以及可拖动的应用内悬浮歌词条。支持扫码登录与播放位置记忆。"
+      },
+      "author": "losting886",
+      "repository": "https://github.com/losting886/cloud-music",
+      "logo": "https://raw.githubusercontent.com/losting886/cloud-music/main/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "tool"
+      ],
+      "version": "1.6.1",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/losting886.music_1.6.1.zip"
+    },
+    {
+      "id": "lianghuan2191-hub.novel-workshop",
+      "name": {
+        "default": "Chapter Workshop",
+        "zh-CN": "拾章小说工坊"
+      },
+      "description": {
+        "default": "A fiction workshop for author-controlled story planning, chapter drafting, continuity, revision, and review.",
+        "zh-CN": "拾章小说工坊：开书策划、章节执行卡、正文与续写、连续性记录、修订和本地文本审读。创作节奏与故事正史由作者决定。"
+      },
+      "author": "lianghuan2191-hub",
+      "repository": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
+      "homepage": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
+      "license": "MIT",
+      "tags": [
+        "skill",
+        "ui",
+        "tool"
+      ],
+      "version": "1.1.0",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.novel-workshop_1.1.0.zip"
     },
     {
       "id": "vanta.niang",
