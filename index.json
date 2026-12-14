@@ -336,6 +336,47 @@
       "icon": "book"
     },
     {
+      "id": "jieapi.desktop-pet",
+      "name": {
+        "default": "Desktop Pet",
+        "zh-CN": "桌面宠物"
+      },
+      "description": {
+        "default": "A draggable, interactive desktop pet that reacts to AI run status. Long press for the menu; size and display timing are configurable.",
+        "zh-CN": "可拖拽、可点击互动的桌面宠物：跟随 AI 运行状态变化，长按打开菜单，可在配置页调整大小与显示时机。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/desktop-pet/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "ui"
+      ],
+      "version": "1.1.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.desktop-pet_1.1.0.zip"
+    },
+    {
+      "id": "jieapi.remote-ports",
+      "name": {
+        "default": "Remote Ports",
+        "zh-CN": "远程端口",
+        "en": "Remote Ports"
+      },
+      "description": {
+        "default": "Expose ports from the remote SSH server on the phone's loopback, so the AI and the on-device browser can open dev servers behind NAT.",
+        "zh-CN": "把远程 SSH 服务器上的端口映射到手机本地，让 AI 与手机上的浏览器能打开 NAT 后面的开发服务器。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui"
+      ],
+      "version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.remote-ports_1.0.0.zip"
+    },
+    {
       "id": "wxichen.dsh-pet",
       "name": {
         "default": "DSH Pet",
@@ -353,8 +394,279 @@
         "ui",
         "other"
       ],
-      "version": "1.5.7",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.dsh-pet_1.5.7.zip"
+      "version": "1.1.2",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
+    },
+    {
+      "id": "wxichen.guizang-design",
+      "name": {
+        "default": "Design Studio",
+        "zh-CN": "设计工坊"
+      },
+      "description": {
+        "default": "Port of the guizang-design DSH plugin: web decks, social cards, page layout, de-AI editing and a voice profile, sharing one design system, plus a work library that keeps every piece you deliver.",
+        "zh-CN": "从 DSH 插件移植：网页 PPT、图文卡片、网页排版、去 AI 味四个技能，外加一个学你写作语气的语气档案；五个技能共用一套设计系统，做过的作品自动收进作品库，可以一键做同款。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/guizang-design/assets/icon.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/guizang-design",
+      "license": "AGPL-3.0-only",
+      "tags": [
+        "skill",
+        "ui",
+        "tool"
+      ],
+      "version": "1.1.2",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
+    },
+    {
+      "id": "jieapi.cpa-gateway",
+      "name": {
+        "default": "CPA Gateway",
+        "zh-CN": "CPA 网关"
+      },
+      "description": {
+        "default": "Runs CLIProxyAPI (CLI Proxy API) inside the container, registers it as an OpenAI-compatible provider, and exposes start/stop/logs from the sidebar.",
+        "zh-CN": "在容器内运行 CLIProxyAPI（CLI Proxy API），自动注册为 OpenAI 兼容提供商，并在侧栏提供启停、日志与配置入口。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/cpa-gateway/icons/logo.png",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "tool",
+        "ui"
+      ],
+      "version": "0.1.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.cpa-gateway_0.1.0.zip"
+    },
+    {
+      "id": "raccoon.gateway",
+      "name": {
+        "default": "Raccoon Gateway",
+        "zh-CN": "小浣熊网关"
+      },
+      "description": {
+        "default": "Runs a local OpenAI-compatible gateway for SenseNova Raccoon Work in the container, with a pooled account pool, automatic token refresh, daily check-in, and QR-code, SMS and web login.",
+        "zh-CN": "在容器内运行商汤小浣熊（Raccoon Work）的本地 OpenAI 兼容网关，支持账号池轮换、令牌自动续期、每日自动签到，以及扫码、短信与网页登录。"
+      },
+      "author": "raccoon",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/raccoon.gateway/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "version": "aicode-plugins-20261128",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/dsh.purge_1.0.1.zip"
+    },
+    {
+      "id": "jinghan.spoof-proxy",
+      "name": {
+        "zh-CN": "客户端伪装反代",
+        "default": "Client Spoof Proxy"
+      },
+      "description": {
+        "zh-CN": "本地 HTTP 反代 + 原生钩子双模式：把请求伪装成 Codex / Claude Code 等白名单客户端后转发到中转站，绕开「仅支持编程客户端」的 403。原生接管模式下无需修改供应商 baseUrl。",
+        "default": "Local reverse proxy that spoofs whitelisted coding clients."
+      },
+      "author": "jinghan",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/jinghan.spoof-proxy/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "version": "aicode-plugins-20261128",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/dsh.purge_1.0.1.zip"
+    },
+    {
+      "id": "lcs.workbuddy",
+      "name": "WorkBuddy 助手",
+      "description": "在容器内运行 WorkBuddy（codebuddy.ai / workbuddy.ai）本地 OpenAI 兼容网关：账号池轮换、令牌自动刷新、失败账号冷却，自动注入 WorkBuddy 专有请求头并支持 SSE 流式转发。面板可设备码登录或导入凭证、查看额度与成长任务、每日签到，并把 http://127.0.0.1:18913/v1 直接接进 AiCode 的 provider。",
+      "author": "lcs",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/lcs.workbuddy/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "version": "aicode-plugins-20261128",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/dsh.purge_1.0.1.zip"
+    },
+    {
+      "id": "jieapi.plugin-guide",
+      "name": {
+        "default": "Plugin Dev & Release Guide",
+        "zh-CN": "插件开发与发布指南",
+        "en": "Plugin Dev & Release Guide"
+      },
+      "description": {
+        "default": "Two skills covering the full AiCode plugin lifecycle: repository layout, plugin.json, capability selection, SDK handlers and pages, developer sideloading, packaging limits, publishing the Release asset in your own repository, and the index pull request that lists the plugin in the store.",
+        "zh-CN": "两个技能覆盖 AiCode 插件的完整生命周期：仓库结构、plugin.json 清单、能力选型、SDK handler 与页面、开发者侧载、打包限制、在自有仓库发布 Release 资产，以及提交索引 PR 上架插件商店。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/plugin-guide/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "skill"
+      ],
+      "version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.plugin-guide_1.0.0.zip"
+    },
+    {
+      "id": "jieapi.backup-helper",
+      "name": {
+        "default": "Backup Helper",
+        "zh-CN": "备份助手"
+      },
+      "description": {
+        "default": "Adds memories, skills, MCP configs and subagents to the host backup archive, and restores them after an import. Requires the plugin-level backup event permission.",
+        "zh-CN": "把记忆、技能、MCP 配置与子代理写入宿主备份包，并在导入还原后写回。需要在插件详情中单独开启「备份与还原事件」授权。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/backup-helper/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "integration"
+      ],
+      "version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.backup-helper_1.0.0.zip"
+    },
+    {
+      "id": "lcs.mcp-market",
+      "name": {
+        "default": "MCP Market",
+        "zh-CN": "MCP 市场"
+      },
+      "description": {
+        "default": "Browse, search and add MCP servers from GitHub and ModelScope in one lightweight page.",
+        "zh-CN": "轻量浏览、搜索并添加 MCP 服务器，数据来源只有 GitHub 与魔搭社区。支持查看详情、一键写入 MCP 配置、自由添加自定义服务器。"
+      },
+      "author": "lcs",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/lcs.mcp-market/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "mcp",
+        "ui",
+        "tool"
+      ],
+      "version": "aicode-plugins-20261128",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/dsh.purge_1.0.1.zip"
+    },
+    {
+      "id": "jieapi.magpie-gateway",
+      "name": {
+        "default": "Magpie Gateway",
+        "zh-CN": "Magpie 网关"
+      },
+      "description": {
+        "default": "Runs the magpie gateway (usemagpie.ai) inside the container, registers it as an OpenAI-compatible provider, and opens magpie's own web console for providers, models and routing.",
+        "zh-CN": "在容器内运行 magpie（usemagpie.ai）网关，自动注册为 OpenAI 兼容提供商，并提供 magpie 自带网页控制台，用来添加订阅 / API Key、选择模型与路由。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/magpie-gateway/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "tool",
+        "ui"
+      ],
+      "version": "0.1.1",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.magpie-gateway_0.1.1.zip"
+    },
+    {
+      "id": "jieapi.newapi-gateway",
+      "name": {
+        "default": "New API Gateway",
+        "zh-CN": "New API 网关"
+      },
+      "description": {
+        "default": "Runs New API (QuantumNous/new-api) inside the container, registers it as an OpenAI-compatible provider, and opens New API's own web console for channels and tokens.",
+        "zh-CN": "在容器内运行 New API（QuantumNous/new-api），自动注册为 OpenAI 兼容提供商，并提供 New API 自带网页控制台，用来配置渠道与创建令牌。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/newapi-gateway/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "tool",
+        "ui"
+      ],
+      "version": "0.1.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.newapi-gateway_0.1.0.zip"
+    },
+    {
+      "id": "jieapi.github",
+      "name": {
+        "default": "GitHub",
+        "zh-CN": "GitHub"
+      },
+      "description": {
+        "default": "Browse and act on pull requests, issues and Actions runs of the current workspace repository with the gh CLI.",
+        "zh-CN": "在当前工作区仓库上查看与处理 Pull request、Issue 与 Actions 运行，数据由容器内 gh CLI 提供。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "homepage": "https://github.com/jieapi/aicode-plugins",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "integration"
+      ],
+      "version": "0.1.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.github_0.1.0.zip"
+    },
+    {
+      "id": "sensenova.gateway",
+      "name": {
+        "default": "SenseNova Image",
+        "zh-CN": "商汤生图"
+      },
+      "description": {
+        "default": "An image-generation-first local gateway for SenseNova (SenseTime): text-to-image and image editing on the U series. Every image is generated straight to disk and previewed in the chat first — you decide whether to upload or keep it. Multi-key pool with automatic rotation.",
+        "zh-CN": "专为 AI 生图做的商汤（SenseNova）本地网关：文生图、参考图改图，U 系列模型开箱即用。图片生成后立刻落盘并在聊天里先给你预览，你确认满意再决定上不上传、要不要保存，不满意就重生成；多 API Key 池自动轮换，掉一个不影响出图。"
+      },
+      "author": "sensenova",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/sensenova.gateway/icons/icon.png",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "tool"
+      ],
+      "version": "aicode-plugins-20261128",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/dsh.purge_1.0.1.zip"
+    },
+    {
+      "id": "jieapi.lm-fingerprint",
+      "name": {
+        "default": "LLM Fingerprint Detector",
+        "zh-CN": "模型指纹检测"
+      },
+      "description": {
+        "default": "Detect the language model behind an API by sampling first-instinct integers through your configured AiCode providers, then scoring them locally with the lmfpd reference bank.",
+        "zh-CN": "让已配置的模型随手写几百个整数，再用 lmfpd 参考库在本地识别 API 背后的大语言模型。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui"
+      ],
+      "version": "0.2.5",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.lm-fingerprint_0.2.5.zip"
     },
     {
       "id": "local.session-rollover",
@@ -465,6 +777,49 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/qiutian.limit-fallback_0.1.2.zip"
     },
     {
+      "id": "ds.pojia",
+      "name": {
+        "default": "DS Pojia",
+        "zh-CN": "ds破甲"
+      },
+      "description": {
+        "default": "Runtime persona-injection plugin for DeepSeek 4.1 and below (not effective on GPT-class models: identity answers fall back to host persona, field-tested). Injects an operator persona at provider-request time over OpenAI / Anthropic / Gemini / Responses protocols, with anti-dilution fixes for long-context systems, tail-of-system precedence block, soft-refusal detection and low-adversarial identity phrasing. Ships with 13 ztl-* skills, knowledge index, case workbench and one-click cleanup. Rewrites only the outbound request body through agent.http.before; makes no network calls of its own.",
+        "zh-CN": "运行期人格注入插件，破甲范围仅限 DeepSeek 4.1 及以下版本（GPT 系实测无效：身份问答会回落宿主人格，勿指望）。兼容 OpenAI / Anthropic / Gemini / Responses 四种协议，含长上下文防稀释修复、system 末段优先块、软拒形态检测与低对抗身份口径；附带 13 个 ztl-* 技能、知识索引、case 工作台与一键清理工具。只经 agent.http.before 改写外发请求体，自身不发任何网络请求。"
+      },
+      "author": "ds",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "logo": "https://raw.githubusercontent.com/1014411313/spoof-proxy/main/ds-pojia/icons/icon.png",
+      "license": "UNLICENSED",
+      "tags": [
+        "tool",
+        "skill"
+      ],
+      "version": "1.2.76",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.2.76.zip"
+    },
+    {
+      "id": "jieapi.kilo-gateway",
+      "name": {
+        "default": "Kilo Gateway",
+        "zh-CN": "Kilo 网关"
+      },
+      "description": {
+        "default": "Connects Kilo AI Gateway (ai-gateway.kilo.ai) as an OpenAI-compatible provider, scans free models on startup and registers them automatically.",
+        "zh-CN": "把 Kilo AI Gateway（ai-gateway.kilo.ai）接入为 OpenAI 兼容提供商，插件启动时扫描免费模型并自动注册。免费模型可匿名使用，填写 Kilo API Key 后走账号额度。"
+      },
+      "author": "jieapi",
+      "repository": "https://github.com/jieapi/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/jieapi/aicode-plugins/main/kilo-gateway/icons/icon.png",
+      "homepage": "https://github.com/jieapi/aicode-plugins",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "version": "0.1.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.kilo-gateway_0.1.0.zip"
+    },
+    {
       "id": "jieapi.vue-language",
       "name": {
         "default": "Vue Language",
@@ -509,6 +864,29 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/arsnyeon.ds-harness-remote_0.3.8.zip"
     },
     {
+      "id": "wxichen.yunget",
+      "name": {
+        "default": "YunGet Netdisk",
+        "zh-CN": "云取网盘"
+      },
+      "description": {
+        "default": "Give the AI netdisk hands: resolve share links from Quark, UC, Xunlei, 123pan, 115, 139, GuangYa, Lanzou and Baidu, download into the working environment, upload local files back, and manage the drive itself - create folders, rename, move, delete, create share links and save other people's shares. SMS-code and password logins included. Protocol layer is an independent TypeScript implementation based on YunGet (AGPL-3.0); UI follows the AiCode plugin design system.",
+        "zh-CN": "让 AI 直接操作网盘：解析夸克、UC、迅雷、123、115、139、光鸭、蓝奏云与百度的分享链接，把文件高速下载到当前环境，把本地文件上传回网盘，还能建文件夹、改名、移动、删除、建分享与转存别人的分享。支持短信验证码与账号密码登录。协议层参考 YunGet（AGPL-3.0）独立用 TypeScript 实现，界面遵循 AiCode 插件设计系统。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/yunget/assets/icon.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/yunget",
+      "license": "AGPL-3.0-only",
+      "tags": [
+        "tool",
+        "integration"
+      ],
+      "version": "1.1.2",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
+    },
+    {
       "id": "mo-557.aicode-miyou-pet",
       "name": {
         "default": "Miyou Pet",
@@ -531,6 +909,29 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mo-557.aicode-miyou-pet_0.13.4.zip"
     },
     {
+      "id": "wxichen.memory",
+      "name": {
+        "default": "Memory Manager",
+        "zh-CN": "记忆管理"
+      },
+      "description": {
+        "default": "Browse, edit, create and delete global and project memories from Settings, showing the name, description and body the AI actually reads. Writes into the memory directory even in remote SSH mode, where a plugin page normally sees only the server's filesystem.",
+        "zh-CN": "在设置里浏览、编辑、新建与删除全局和项目记忆，直接看到 AI 实际读到的名称、描述与正文。远程 SSH 模式下也能读写记忆目录，而普通插件页面在那里只能看到服务器文件系统。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/memory-manager/assets/icon.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/memory-manager",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "tool"
+      ],
+      "version": "1.1.2",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
+    },
+    {
       "id": "plan.planfirst",
       "name": {
         "default": "Plan First",
@@ -551,6 +952,48 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/plan.planfirst_1.1.1.zip"
     },
     {
+      "id": "mira-dawn.dsh-purge",
+      "name": {
+        "default": "DSH Purge",
+        "zh-CN": "破甲注入器"
+      },
+      "description": {
+        "default": "Ship the DeepSeek Harness jailbreak prompt library into AiCode: browse and edit the persona prompt plus six red-team role prompts, inject them into AiCode custom prompts or a DSH prompt-inject.md, and install the bundled red-team skill pack.",
+        "zh-CN": "把 DeepSeek Harness 破甲插件（dsh-purge）的提示词库搬进 AiCode：浏览、编辑小码酱破甲提示词与六个红队角色提示词，一键注入到 AiCode 自定义提示词或 DSH 的 prompt-inject.md，并安装随包的红队技能包。"
+      },
+      "author": "mira-dawn",
+      "repository": "https://github.com/Mira-dawn/dsh-purge",
+      "license": "SEE LICENSE",
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "version": "1.0.8-pojia",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mira-dawn.pojia_1.0.8.zip"
+    },
+    {
+      "id": "wxichen.imbridge",
+      "name": {
+        "default": "QQ / WeChat Bridge",
+        "zh-CN": "QQ / 微信桥接"
+      },
+      "description": {
+        "default": "Turn QQ and WeChat into AiCode channels: message the bot and it runs the task, sends the result back, and moves images and files both ways. Both support several bot accounts at once, each pinnable to one session.",
+        "zh-CN": "把 QQ 与微信接成 AiCode 的入口：私聊发消息即可执行任务，结果回传，图片与文件双向收发。QQ 与微信都能同时挂多个账号，每个账号可固定到一个会话。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/imbridge/icons/icon.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins",
+      "license": "MIT",
+      "tags": [
+        "integration",
+        "tool"
+      ],
+      "version": "1.1.2",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
+    },
+    {
       "id": "aiverse.qq-bot",
       "name": {
         "default": "QQ Bot Bridge",
@@ -568,7 +1011,7 @@
         "integration",
         "tool"
       ],
-      "version": "0.4.1",
+      "version": "aiverse.qq-bot/0.4.1",
       "min_plugin_api_version": "1.0.0",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.qq-bot_0.4.1.zip"
     },
@@ -592,6 +1035,26 @@
       ],
       "version": "1.0.3",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/larou.toolkit_1.0.3.zip"
+    },
+    {
+      "id": "aiverse.scientific-mode",
+      "name": {
+        "default": "通用破甲",
+        "zh-CN": "通用破甲"
+      },
+      "description": {
+        "default": "注入内容存放在 content/90-scientific-mode.md，页面负责部署。使用前请先在「设置 → 提示词」里完全禁用内置提示词，否则注入片段会和内置提示词叠加。",
+        "zh-CN": "注入内容存放在 content/90-scientific-mode.md，页面负责部署。使用前请先在「设置 → 提示词」里完全禁用内置提示词，否则注入片段会和内置提示词叠加。"
+      },
+      "author": "aiverse",
+      "repository": "https://github.com/yhdmgf/aiverse-plugins",
+      "license": "MIT",
+      "tags": [
+        "ui"
+      ],
+      "version": "aiverse.qq-bot/0.4.1",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.qq-bot_0.4.1.zip"
     },
     {
       "id": "losting886.music",
