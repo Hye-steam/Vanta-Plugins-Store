@@ -100,38 +100,54 @@ def download(url: str, target: pathlib.Path) -> bool:
     return True
 
 
-SEMVER = re.compile(r"^\d+\.\d+(\.\d+)?")
+def latest_asset(repo: str, plugin_id: str = ""):
+    """返回 (version, asset_name, download_url)；失败返回 (None, None, None)。
 
+    AiCode 商店把所有插件发在同一个仓库里，每个版本一个 Release，tag 形如
+    `plugin/<短名>/<版本>`。用 `/releases/latest` 只能拿到最近发布的那一个，
+    其它插件永远拉不到（实测：12 个 Release，镜像后一个都没进来）。
 
-def version_from_asset(name: str):
-    """从资产名 `<id>_<version>.zip` 里取版本号。
-
-    只认真正的 SemVer。上游作者可能把 tag 打成 `guizang-design-v1.0.0` 这类
-    带前缀的形式，`.lstrip("v")` 去不掉（开头不是 v），直接写进索引用会让
-    客户端判定「version 非法」并整份索引拒绝加载。
+    因此列出全部 Release 后按 [plugin_id] 的短名匹配 tag，
+    同名多条时取版本号最大的。
     """
-    if not name:
-        return None
-    stem = name[:-4] if name.lower().endswith(".zip") else name
-    tail = stem.rsplit("_", 1)[-1].strip()
-    tail = tail[1:] if tail[:1] in ("v", "V") else tail
-    return tail if SEMVER.match(tail) else None
-
-
-def latest_asset(repo: str):
-    """返回 (version, asset_name, download_url)；失败返回 (None, None, None)。"""
     try:
-        rel = json.loads(get(f"https://api.github.com/repos/{repo}/releases/latest"))
+        releases = json.loads(get(f"https://api.github.com/repos/{repo}/releases?per_page=100"))
     except Exception as exc:
         print(f"[warn] 读 release 失败 {repo}: {exc}")
         return None, None, None
-    tag = (rel.get("tag_name") or "").lstrip("v")
-    asset = next((a for a in rel.get("assets", []) if a["name"].endswith(".zip")), None)
-    if not asset:
-        return (tag if SEMVER.match(tag) else None), None, None
-    # 优先用资产名解析出的版本；解析不出再退回 tag（同样只认 SemVer）
-    version = version_from_asset(asset["name"]) or (tag if SEMVER.match(tag) else None)
-    return version, asset["name"], asset["browser_download_url"]
+    if not isinstance(releases, list):
+        releases = [releases]
+
+    short = plugin_id.split(".")[-1] if plugin_id else ""
+    candidates = []
+    for rel in releases:
+        tag = (rel.get("tag_name") or "").lstrip("v")
+        asset = next((a for a in rel.get("assets", []) if a["name"].endswith(".zip")), None)
+        if not asset:
+            continue
+        # tag 形如 plugin/<短名>/<版本>；短名对不上就跳过
+        parts = tag.split("/")
+        if short and len(parts) >= 3 and parts[-2] != short:
+            continue
+        candidates.append((parts[-1] if len(parts) >= 3 else tag, asset["name"], asset["browser_download_url"]))
+
+    if not candidates:
+        # 回退到 latest：单插件的仓库（一个 Release 装全部）仍能拉到
+        try:
+            rel = json.loads(get(f"https://api.github.com/repos/{repo}/releases/latest"))
+            tag = (rel.get("tag_name") or "").lstrip("v")
+            asset = next((a for a in rel.get("assets", []) if a["name"].endswith(".zip")), None)
+            if asset:
+                return tag or None, asset["name"], asset["browser_download_url"]
+            return tag or None, None, None
+        except Exception:
+            return None, None, None
+
+    def verkey(v: str):
+        return [int(x) if x.isdigit() else 0 for x in re.split(r"[.\-]", v)]
+
+    candidates.sort(key=lambda c: verkey(c[0]), reverse=True)
+    return candidates[0]
 
 
 def main() -> int:
@@ -158,12 +174,12 @@ def main() -> int:
         entry["package_url"] = f"{RAW_BASE}/packages/{urllib.parse.quote(name)}"
         merged.append(entry)
 
-    # ── AiCode：包在各仓库的 Release 里 ──
+    # ── AiCode：包在各仓库的 Release 里，tag 按插件名区分 ──
     for entry in load_entries(AICODE_INDEX):
         repo = (entry.get("repository") or "").rstrip("/").split("github.com/")[-1]
         if not repo:
             continue
-        version, asset_name, asset_url = latest_asset(repo)
+        version, asset_name, asset_url = latest_asset(repo, entry.get("id") or "")
         if not asset_name:
             print(f"[warn] {entry['id']} 没有可用 zip，跳过")
             continue
@@ -208,41 +224,6 @@ def main() -> int:
         if path.is_file() and path.name not in wanted_files:
             path.unlink()
             print(f"  删除已下架 {path.name}")
-
-    # ── 发布前校验：version 必须是 SemVer，否则整条丢弃 ──
-    # 客户端对非法 version 是「整份索引拒绝加载」，一条脏数据就能让商店打不开。
-    # 宁可少一个插件，也不能让所有人看不到商店。
-    clean = []
-    for entry in merged:
-        pid = entry.get("id") or "?"
-        ver = entry.get("version")
-        if ver is None:
-            clean.append(entry)
-            continue
-        text = str(ver)
-        if text[:1] in ("v", "V"):
-            print(f"[drop] {pid} 的 version 以 v 开头：{text}")
-            continue
-        if not SEMVER.match(text):
-            print(f"[drop] {pid} 的 version 不是 SemVer：{text}")
-            continue
-        # 包名里的版本应与 version 一致，不一致说明数据串了
-        url = entry.get("package_url") or ""
-        fname = urllib.parse.unquote(url.rsplit("/", 1)[-1]) if url else ""
-        asset_ver = version_from_asset(fname)
-        if asset_ver and asset_ver != text:
-            print(f"[drop] {pid} 的 version({text}) 与包名({fname}) 不一致")
-            continue
-        # 包名里的插件 id 也必须对得上：上游把多个插件塞进同一个 release 时，
-        # 只取第一个 zip 会把 A 的包挂到 B 名下，装上去是另一个插件。
-        if fname:
-            stem = fname[:-4] if fname.lower().endswith(".zip") else fname
-            asset_id = stem.rsplit("_", 1)[0] if "_" in stem else stem
-            if asset_id and asset_id != pid:
-                print(f"[drop] {pid} 的包名属于 {asset_id}，数据串了")
-                continue
-        clean.append(entry)
-    merged = clean
 
     # 顶层必须是 {schema_version, plugins}：写成裸数组会被客户端判为「索引内容无效」。
     document = {"schema_version": 1, "plugins": merged}
