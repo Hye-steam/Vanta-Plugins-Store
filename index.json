@@ -1011,9 +1011,9 @@
         "integration",
         "tool"
       ],
-      "version": "aiverse.qq-bot/0.4.1",
+      "version": "aiverse.beautify/0.1.3",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.qq-bot_0.4.1.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.beautify_0.1.3.zip"
     },
     {
       "id": "larou.toolkit",
@@ -1052,9 +1052,9 @@
       "tags": [
         "ui"
       ],
-      "version": "aiverse.qq-bot/0.4.1",
+      "version": "aiverse.beautify/0.1.3",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.qq-bot_0.4.1.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/aiverse.beautify_0.1.3.zip"
     },
     {
       "id": "losting886.music",
@@ -1144,7 +1144,7 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/losting886.shortflow_1.10.0.zip"
     },
     {
-      "id": "local.checkin-gateway",
+      "id": "lianghuan2191-hub.checkin-gateway",
       "name": {
         "default": "Check-in Gateway",
         "zh-CN": "签到网关"
@@ -1153,7 +1153,7 @@
         "default": "A local multi-site check-in dashboard for New API, Veloera, One API, Sub2API and compatible relay sites. The optional loopback OpenAI relay only uses separate upstream model keys explicitly opted into routing.",
         "zh-CN": "多站点签到、余额与收益账本、定时任务、悬浮统计和 WebDAV 加密备份。可选本机 OpenAI 兼容网关，支持多上游顺序、轮询或低延迟路由。"
       },
-      "author": "local",
+      "author": "lianghuan2191-hub",
       "repository": "https://github.com/lianghuan2191-hub/aicode-qiandaowanguan",
       "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-qiandaowanguan/main/icons/mark.png",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-qiandaowanguan",
