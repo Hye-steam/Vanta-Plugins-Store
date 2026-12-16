@@ -665,8 +665,8 @@
         "tool",
         "ui"
       ],
-      "version": "0.2.5",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.lm-fingerprint_0.2.5.zip"
+      "version": "0.3.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/jieapi.lm-fingerprint_0.3.0.zip"
     },
     {
       "id": "local.session-rollover",
@@ -1150,8 +1150,8 @@
         "zh-CN": "签到网关"
       },
       "description": {
-        "default": "A local multi-site check-in dashboard for New API, Veloera, One API, Sub2API and compatible relay sites. The optional loopback OpenAI relay only uses separate upstream model keys explicitly opted into routing.",
-        "zh-CN": "多站点签到、余额与收益账本、定时任务、悬浮统计和 WebDAV 加密备份。可选本机 OpenAI 兼容网关，支持多上游顺序、轮询或低延迟路由。"
+        "default": "A local multi-site check-in dashboard for New API, Veloera, One API, Sub2API and compatible relay sites. The optional loopback OpenAI relay uses model keys or explicitly enabled Bearer login tokens.",
+        "zh-CN": "多站点签到、余额与收益账本、定时任务、悬浮统计和 WebDAV 加密备份。可选本机 OpenAI 兼容网关，支持模型 Key 或显式启用的网页登录 Bearer 令牌。"
       },
       "author": "lianghuan2191-hub",
       "repository": "https://github.com/lianghuan2191-hub/aicode-qiandaowanguan",
@@ -1163,9 +1163,33 @@
         "tool",
         "ui"
       ],
-      "version": "1.4.2",
+      "version": "1.4.4",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.2.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.4.zip"
+    },
+    {
+      "id": "wxichen.bohrium-gateway",
+      "name": {
+        "default": "Bohrium Gateway (Fixed)",
+        "zh-CN": "Bohrium 网关（修）"
+      },
+      "description": {
+        "default": "Connect a Bohrium account pool to AiCode: registers a local OpenAI-compatible model gateway backed by web-session direct model calls (scix/llm), supports WeChat QR, phone code, email code and password login via the embedded official login page, and credential import. Bohrium currently only keeps the newcomer bonus quota: daily tasks, the Windows 10000 client photon benefit, the 7-item novice tasks and invite activities are closed; the official model gateway API Key now only works with account balance.",
+        "zh-CN": "把 Bohrium（玻尔）账号池接入 AiCode：注册本地 OpenAI 兼容模型网关（官方 API Key 现仅能使用账户余额，已改为网页登录态直调会话模型），登录页内嵌官方登录页，支持微信扫码、手机号验证码、邮箱验证码、账号密码登录及凭证导入。Bohrium 官方当前只保留新人赠送额度，每日任务、Windows 客户端 10000 光子、 7 项新手任务与邀请活动均已关闭；本插件不包含邀请码绑定。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/bohrium-gateway/icons/icon.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/bohrium-gateway",
+      "license": "MIT",
+      "tags": [
+        "provider",
+        "integration",
+        "ui"
+      ],
+      "version": "1.1.2",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
     },
     {
       "id": "vanta.niang",
@@ -1181,7 +1205,8 @@
       "license": "MIT",
       "version": "2.6.49",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.niang_2.6.49.zip",
-      "repository": "https://github.com/Hye-steam/Vanta-Plugins-Store"
+      "repository": "https://github.com/Hye-steam/Vanta-Plugins-Store",
+      "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.niang.png"
     },
     {
       "id": "vanta.gateway",
@@ -1201,8 +1226,9 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.gateway_1.0.185.zip",
-      "repository": "https://github.com/Hye-steam/VantaCode-Desktop",
-      "sha256": "6f92c484c4df04db72e7f200983fcccb393b2f4ba7053bd2e5a194c1e9a4fb99"
+      "repository": "https://github.com/Hye-steam/VantaCode",
+      "sha256": "6f92c484c4df04db72e7f200983fcccb393b2f4ba7053bd2e5a194c1e9a4fb99",
+      "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.gateway.png"
     },
     {
       "id": "dsh.purge",
