@@ -1195,14 +1195,14 @@
       },
       "author": "vanta",
       "license": "GPL-3.0",
-      "version": "1.0.184",
+      "version": "1.0.185",
       "tags": [
         "provider",
         "integration"
       ],
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.gateway_1.0.184.zip",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.gateway_1.0.185.zip",
       "repository": "https://github.com/Hye-steam/VantaCode-Desktop",
-      "sha256": "8772636c9a679b23232d2b21930ece81620b38a19360bf501c4d74167bc64f80"
+      "sha256": "6f92c484c4df04db72e7f200983fcccb393b2f4ba7053bd2e5a194c1e9a4fb99"
     },
     {
       "id": "dsh.purge",
