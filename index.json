@@ -1090,15 +1090,16 @@
       "author": "lianghuan2191-hub",
       "repository": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
+      "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-xiaoshuogonfan/main/chapter-workshop/icons/novel-workshop.png",
       "license": "MIT",
       "tags": [
         "skill",
         "ui",
         "tool"
       ],
-      "version": "1.2.1",
+      "version": "1.3.0",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.novel-workshop_1.2.1.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.novel-workshop_1.3.0.zip"
     },
     {
       "id": "adcc.mmsp-bridge",
@@ -1140,8 +1141,8 @@
         "ui",
         "integration"
       ],
-      "version": "1.10.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/losting886.shortflow_1.10.0.zip"
+      "version": "3.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/losting886.shortflow_3.0.0.zip"
     },
     {
       "id": "lianghuan2191-hub.checkin-gateway",
@@ -1168,28 +1169,26 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.4.zip"
     },
     {
-      "id": "wxichen.bohrium-gateway",
+      "id": "lcs.skill-market",
       "name": {
-        "default": "Bohrium Gateway (Fixed)",
-        "zh-CN": "Bohrium 网关（修）"
+        "default": "Skill Market",
+        "zh-CN": "技能市场"
       },
       "description": {
-        "default": "Connect a Bohrium account pool to AiCode: registers a local OpenAI-compatible model gateway backed by web-session direct model calls (scix/llm), supports WeChat QR, phone code, email code and password login via the embedded official login page, and credential import. Bohrium currently only keeps the newcomer bonus quota: daily tasks, the Windows 10000 client photon benefit, the 7-item novice tasks and invite activities are closed; the official model gateway API Key now only works with account balance.",
-        "zh-CN": "把 Bohrium（玻尔）账号池接入 AiCode：注册本地 OpenAI 兼容模型网关（官方 API Key 现仅能使用账户余额，已改为网页登录态直调会话模型），登录页内嵌官方登录页，支持微信扫码、手机号验证码、邮箱验证码、账号密码登录及凭证导入。Bohrium 官方当前只保留新人赠送额度，每日任务、Windows 客户端 10000 光子、 7 项新手任务与邀请活动均已关闭；本插件不包含邀请码绑定。"
+        "default": "Search AI skills across SkillHub, ClaudeSkills.club, skills.sh and GitHub, preview SKILL.md, translate English skills into Chinese, and install a skill into ~/.aicode/skills with one tap so the next chat session can use it.",
+        "zh-CN": "跨站搜索 AI 技能：接入腾讯 SkillHub、ClaudeSkills.club、skills.sh 与 GitHub 四个技能站，关键词搜索、查看 SKILL.md 预览，内置英译中翻译（自动翻译描述与正文），一键安装到本应用的全局技能目录（~/.aicode/skills），新开会话即可使用。"
       },
-      "author": "wxichen",
-      "repository": "https://github.com/wxichen/aicode-plugins",
-      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/bohrium-gateway/icons/icon.png",
-      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/bohrium-gateway",
+      "author": "lcs",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "logo": "https://raw.githubusercontent.com/Hakusho1dhsj/wuziqi/aicode-plugins/lcs.skill-market/icons/icon.png",
       "license": "MIT",
       "tags": [
-        "provider",
-        "integration",
+        "skill",
+        "tool",
         "ui"
       ],
-      "version": "1.1.2",
-      "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
+      "version": "aicode-plugins-20261128",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/dsh.purge_1.0.1.zip"
     },
     {
       "id": "vanta.niang",
