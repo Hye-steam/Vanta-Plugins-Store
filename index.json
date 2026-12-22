@@ -1164,9 +1164,9 @@
         "tool",
         "ui"
       ],
-      "version": "1.4.4",
+      "version": "1.4.5",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.4.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.5.zip"
     },
     {
       "id": "lcs.skill-market",
@@ -1237,6 +1237,29 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/xixia666.workflow-panel_1.9.8.zip"
     },
     {
+      "id": "wxichen.artex-ops",
+      "name": {
+        "default": "ARTEX Ops",
+        "zh-CN": "ARTEX 渗透编排"
+      },
+      "description": {
+        "default": "Conversational penetration-testing orchestration for authorized testing. A state layer plus 31 pt_* tools: mission and phase machine, intent queue, asset graph, attack-chain assertions, evidence-gated findings, 64-class coverage matrix, active probes, auth diffing, bypass variants, OAST callbacks and HAR import. State stays on the phone; outbound requests, OOB listener and recording proxy run in the current execution environment (local container or SSH server via a deployed bridge). Authorized testing, CTF and own assets only.",
+        "zh-CN": "对话式渗透测试编排（仅限授权测试）。由状态层与 31 个 pt_* 工具组成：mission 与阶段机、意图队列与多 worker 交接、资产图、攻击链断言、证据门、64 类漏洞覆盖矩阵、确定性主动探针、多身份认证差分、网关绕过、OAST 回连、HAR 流量导入与业务逻辑不变量。同时支持本地容器与 SSH 远程执行环境：状态留在手机端，出站请求、OOB 监听与录制代理通过部署的桥在当前执行环境运行。仅限已书面授权的渗透测试、CTF、靶场与自有资产使用。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/artex-ops/assets/icon.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/artex-ops",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "skill"
+      ],
+      "version": "1.1.2",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
+    },
+    {
       "id": "vanta.niang",
       "name": {
         "default": "Vanta Niang",
@@ -1271,7 +1294,7 @@
         "integration"
       ],
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.gateway_1.0.186.zip",
-      "repository": "https://github.com/Hye-steam/VantaCode-Desktop",
+      "repository": "https://github.com/Hye-steam/VantaCode",
       "sha256": "e0786932639f9c2b23c25a1363a4a135a12ab776b11e51cc7f0903452858a522",
       "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.gateway.png"
     },
