@@ -1214,6 +1214,29 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
     },
     {
+      "id": "xixia666.workflow-panel",
+      "name": {
+        "default": "Workflow Panel",
+        "zh-CN": "工作流面板"
+      },
+      "description": {
+        "default": "Build and run node-based workflows mixing shell commands, AI prompts, conditions, logic and extraction nodes, with AI CRUD tools and a workflow development skill.",
+        "zh-CN": "在项目工具抽屉里用节点画布编排并运行由 Shell、AI、条件、逻辑与运算节点组成的工作流，并提供 AI 管理工作流工具与开发 Skill。"
+      },
+      "author": "xixia666",
+      "repository": "https://github.com/xixia666/workflow-panel",
+      "logo": "https://raw.githubusercontent.com/xixia666/workflow-panel/main/icons/icon.png",
+      "homepage": "https://github.com/xixia666/workflow-panel",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui"
+      ],
+      "version": "1.9.8",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/xixia666.workflow-panel_1.9.8.zip"
+    },
+    {
       "id": "vanta.niang",
       "name": {
         "default": "Vanta Niang",
