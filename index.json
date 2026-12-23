@@ -1260,6 +1260,53 @@
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/wxichen.guizang-design_1.1.2.zip"
     },
     {
+      "id": "lianghuan2191-hub.qiguang-ui",
+      "name": {
+        "default": "Qiguang Interface Studio",
+        "zh-CN": "栖光 UI 工坊"
+      },
+      "description": {
+        "default": "An AiCode interface studio with offline design references, a curated style atlas, review checklists and optional current-workspace AI analysis of user-selected files and HTTPS references.",
+        "zh-CN": "面向 AiCode 的界面设计工坊：提供离线设计方向、知识检索和风格图鉴，也可读取当前工作区中用户指定的文件、引用单个 HTTPS 网页并发送给工作区 AI。体验审查只生成待人工核对清单。"
+      },
+      "author": "lianghuan2191-hub",
+      "repository": "https://github.com/lianghuan2191-hub/aicode-ui",
+      "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-ui/main/qiguang-ui-studio/icons/qiguang-ui-256.png",
+      "homepage": "https://github.com/lianghuan2191-hub/aicode-ui",
+      "license": "SEE LICENSE",
+      "tags": [
+        "tool",
+        "skill",
+        "ui"
+      ],
+      "version": "1.4.0",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.qiguang-ui_1.4.0.zip"
+    },
+    {
+      "id": "qwq416.teamwork",
+      "name": {
+        "default": "Agent Teamwork",
+        "zh-CN": "智能体团队协作"
+      },
+      "description": {
+        "default": "An executable multi-agent workflow with in-process agent group chat, peer-to-peer Q&A messaging, default-on configurable kickoff discussions, user-selected model pools, resilient model routing, serialized versioned checkpoints, permission-checked host tools, resumable state, and streamed progress.",
+        "zh-CN": "可执行的多智能体团队工作流：支持子代理群聊讨论会（默认开启、可手动关闭）、进程内点对点互聊与消息总线、防死循环熔断、用户选择模型池、韧性模型路由、串行化版本检查点、宿主权限工具、断点续跑与实时进度。"
+      },
+      "author": "qwq416",
+      "repository": "https://github.com/QWQ416/aicode-",
+      "license": "MIT",
+      "tags": [
+        "agent",
+        "tool",
+        "skill",
+        "integration"
+      ],
+      "version": "1.7.4",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/local.teamwork_1.7.4.zip"
+    },
+    {
       "id": "vanta.niang",
       "name": {
         "default": "Vanta Niang",
