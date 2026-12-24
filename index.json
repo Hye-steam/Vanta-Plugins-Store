@@ -1326,9 +1326,33 @@
         "ui",
         "skill"
       ],
-      "version": "1.2.0",
+      "version": "1.3.0",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/agnes.free-media_1.2.0.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.free-media_1.3.0.zip"
+    },
+    {
+      "id": "lianghuan2191-hub.free-media",
+      "name": {
+        "default": "Free Image & Video",
+        "zh-CN": "免费生图生视频"
+      },
+      "description": {
+        "default": "A multi-provider image and video creation workspace for Agnes, SenseNova and Doubao Seedream/Seedance, with encrypted multi-key rotation and asynchronous task history.",
+        "zh-CN": "多供应商免费生图生视频工作台，支持 Agnes、商汤 SenseNova、豆包 Seedream/Seedance，提供加密多 Key 轮询、失败冷却、异步任务与作品历史。"
+      },
+      "author": "lianghuan2191-hub",
+      "repository": "https://github.com/lianghuan2191-hub/aicode-video",
+      "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-video/main/icons/free-media.png",
+      "homepage": "https://github.com/lianghuan2191-hub/aicode-video",
+      "license": "MIT",
+      "tags": [
+        "tool",
+        "ui",
+        "skill"
+      ],
+      "version": "1.3.0",
+      "min_plugin_api_version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.free-media_1.3.0.zip"
     },
     {
       "id": "vanta.niang",
