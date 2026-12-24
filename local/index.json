@@ -1,104 +1,104 @@
 [
-    {
-        "id": "vanta.niang",
-        "name": {
-            "default": "Vanta Niang",
-            "zh-CN": "Vanta娘"
-        },
-        "description": {
-            "default": "VantaCode's own desktop pet: per-state animation clips, speech bubbles, draggable overlay, adjustable size.",
-            "zh-CN": "VantaCode 自研桌宠：按状态播放动画片段，带气泡台词、可拖拽、可调大小。"
-        },
-        "author": "vanta",
-        "license": "MIT",
-        "version": "2.6.49",
-        "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.niang_2.6.49.zip",
-        "repository": "https://github.com/Hye-steam/Vanta-Plugins-Store",
-        "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.niang.png"
+  {
+    "id": "vanta.niang",
+    "name": {
+      "default": "Vanta Niang",
+      "zh-CN": "Vanta娘"
     },
-    {
-        "id": "vanta.gateway",
-        "name": {
-            "default": "VantaGate",
-            "zh-CN": "VantaGate 网关"
-        },
-        "description": {
-            "default": "Local OpenAI-compatible gateway that pools free model channels into one provider. Runs a resident HTTP server and registers itself as a provider automatically.",
-            "zh-CN": "本地 OpenAI 兼容网关，把多个免费模型渠道汇成一个供应商。插件常驻并自动注册为供应商，装完即可在模型列表里选到。"
-        },
-        "author": "vanta",
-        "license": "GPL-3.0",
-        "version": "1.0.186",
-        "tags": [
-            "provider",
-            "integration"
-        ],
-        "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.gateway_1.0.186.zip",
-        "repository": "https://github.com/Hye-steam/VantaCode",
-        "sha256": "e0786932639f9c2b23c25a1363a4a135a12ab776b11e51cc7f0903452858a522",
-        "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.gateway.png"
+    "description": {
+      "default": "VantaCode's own desktop pet: per-state animation clips, speech bubbles, draggable overlay, adjustable size.",
+      "zh-CN": "VantaCode 自研桌宠：按状态播放动画片段，带气泡台词、可拖拽、可调大小。"
     },
-    {
-        "id": "dsh.purge",
-        "name": {
-            "default": "DSH Purge",
-            "zh-CN": "破甲注入器"
-        },
-        "description": {
-            "default": "Official pick, contributed by a community member: ships the DeepSeek Harness (dsh-purge) jailbreak prompt library into VantaCode — browse and edit the persona prompt plus six red-team role prompts, inject them into VantaCode custom prompts or a DSH prompt-inject.md, and install the bundled red-team skill pack.",
-            "zh-CN": "官方收录 · 群友提供：把 DeepSeek Harness 破甲插件（dsh-purge）的提示词库搬进 VantaCode，可浏览、编辑小码酱破甲提示词与六个红队角色提示词，一键注入到 VantaCode 自定义提示词或 DSH 的 prompt-inject.md，并安装随包的红队技能包。"
-        },
-        "author": "牛马圣体",
-        "license": "SEE LICENSE",
-        "version": "1.0.7",
-        "tags": [
-            "skill",
-            "tool"
-        ],
-        "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/dsh.purge_1.0.7.zip",
-        "repository": "https://github.com/Hye-steam/Vanta-Plugins-Store",
-        "sha256": "01a846b5fae87a2b4b4f3720a4f5e4a2b19e1b546ab8b0343fce1bc583fcd45d"
+    "author": "vanta",
+    "license": "MIT",
+    "version": "2.6.49",
+    "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.niang_2.6.49.zip",
+    "repository": "https://github.com/Hye-steam/Vanta-Plugins-Store",
+    "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.niang.png"
+  },
+  {
+    "id": "vanta.gateway",
+    "name": {
+      "default": "VantaGate",
+      "zh-CN": "VantaGate 网关"
     },
-    {
-        "id": "magpie.gateway",
-        "name": {
-            "default": "Magpie Gateway",
-            "zh-CN": "Magpie 网关"
-        },
-        "description": {
-            "default": "Runs magpie, the local AI gateway, inside the app's Linux environment: one endpoint speaking OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, pooling several Claude/ChatGPT/Copilot subscriptions behind one model name with quota-aware failover, and masking secrets before a request leaves the machine. Ships a native panel for status, install, start/stop, ports, web key and install proxy, plus an OpenAI-compatible provider.",
-            "zh-CN": "在 App 的 Linux 环境里安装并托管 magpie 本地 AI 网关：一个端点同时说 OpenAI Chat、OpenAI Responses、Anthropic Messages 与 Gemini，把多个 Claude / ChatGPT / Copilot 订阅汇成一个模型名并按额度自动切换，请求出本机前把密钥等敏感值替换成占位符。自带原生面板：状态、安装、启停、端口、网页 key、安装代理，并注册为 OpenAI 兼容供应商。"
-        },
-        "author": "magpie",
-        "license": "MIT",
-        "version": "1.4.1",
-        "tags": [
-            "provider",
-            "integration"
-        ],
-        "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/magpie.gateway_1.4.1.zip",
-        "repository": "https://github.com/htwdwu/magpie-gateway",
-        "sha256": "6fa769b45146206e0cefa559dd7cc50537900ee8ad0dead056a8daed5550f96b"
+    "description": {
+      "default": "Local OpenAI-compatible gateway that pools free model channels into one provider. Runs a resident HTTP server and registers itself as a provider automatically.",
+      "zh-CN": "本地 OpenAI 兼容网关，把多个免费模型渠道汇成一个供应商。插件常驻并自动注册为供应商，装完即可在模型列表里选到。"
     },
-    {
-        "id": "vanta.pet",
-        "name": {
-            "default": "VantaCode Desktop Pet",
-            "zh-CN": "VantaCode 桌宠"
-        },
-        "description": {
-            "default": "Official desktop companion for VantaCode on Windows: floating transparent window, per-state animation clips, draggable anywhere, speech bubbles, size and opacity adjustable. Follows the agent's real activity by reading local LLM call records. Computer use only - needs Windows and Node.js; does nothing on the phone app.",
-            "zh-CN": "VantaCode 官方电脑端桌宠：透明悬浮窗、按状态播放动画、可拖拽、气泡台词、大小与透明度可调，通过读取本地模型调用记录自动跟随 AI 干活状态。【仅电脑端使用】需要 Windows 版 VantaCode 与本机 Node.js，手机端装上不会显示桌宠。"
-        },
-        "author": "vanta",
-        "license": "GPL-3.0",
-        "version": "1.2.1",
-        "tags": [
-            "ui",
-            "integration"
-        ],
-        "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.pet_1.2.1.zip",
-        "repository": "https://github.com/Hye-steam/VantaCode-Desktop",
-        "sha256": "673fcda10959038c5daf6b87e2ffc8c07baa5220a211032ba6ae11cc5544a7c0"
-    }
+    "author": "vanta",
+    "license": "GPL-3.0",
+    "version": "1.0.187",
+    "tags": [
+      "provider",
+      "integration"
+    ],
+    "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.gateway_1.0.187.zip",
+    "repository": "https://github.com/Hye-steam/VantaCode-Desktop",
+    "sha256": "94c6dc676d3bd35a9972277c0e4cb0ed69815847c0cb0235a36086515300a99c",
+    "logo": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/assets/vanta.gateway.png"
+  },
+  {
+    "id": "dsh.purge",
+    "name": {
+      "default": "DSH Purge",
+      "zh-CN": "破甲注入器"
+    },
+    "description": {
+      "default": "Official pick, contributed by a community member: ships the DeepSeek Harness (dsh-purge) jailbreak prompt library into VantaCode — browse and edit the persona prompt plus six red-team role prompts, inject them into VantaCode custom prompts or a DSH prompt-inject.md, and install the bundled red-team skill pack.",
+      "zh-CN": "官方收录 · 群友提供：把 DeepSeek Harness 破甲插件（dsh-purge）的提示词库搬进 VantaCode，可浏览、编辑小码酱破甲提示词与六个红队角色提示词，一键注入到 VantaCode 自定义提示词或 DSH 的 prompt-inject.md，并安装随包的红队技能包。"
+    },
+    "author": "牛马圣体",
+    "license": "SEE LICENSE",
+    "version": "1.0.7",
+    "tags": [
+      "skill",
+      "tool"
+    ],
+    "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/dsh.purge_1.0.7.zip",
+    "repository": "https://github.com/Hye-steam/Vanta-Plugins-Store",
+    "sha256": "01a846b5fae87a2b4b4f3720a4f5e4a2b19e1b546ab8b0343fce1bc583fcd45d"
+  },
+  {
+    "id": "magpie.gateway",
+    "name": {
+      "default": "Magpie Gateway",
+      "zh-CN": "Magpie 网关"
+    },
+    "description": {
+      "default": "Runs magpie, the local AI gateway, inside the app's Linux environment: one endpoint speaking OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, pooling several Claude/ChatGPT/Copilot subscriptions behind one model name with quota-aware failover, and masking secrets before a request leaves the machine. Ships a native panel for status, install, start/stop, ports, web key and install proxy, plus an OpenAI-compatible provider.",
+      "zh-CN": "在 App 的 Linux 环境里安装并托管 magpie 本地 AI 网关：一个端点同时说 OpenAI Chat、OpenAI Responses、Anthropic Messages 与 Gemini，把多个 Claude / ChatGPT / Copilot 订阅汇成一个模型名并按额度自动切换，请求出本机前把密钥等敏感值替换成占位符。自带原生面板：状态、安装、启停、端口、网页 key、安装代理，并注册为 OpenAI 兼容供应商。"
+    },
+    "author": "magpie",
+    "license": "MIT",
+    "version": "1.4.1",
+    "tags": [
+      "provider",
+      "integration"
+    ],
+    "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/magpie.gateway_1.4.1.zip",
+    "repository": "https://github.com/htwdwu/magpie-gateway",
+    "sha256": "6fa769b45146206e0cefa559dd7cc50537900ee8ad0dead056a8daed5550f96b"
+  },
+  {
+    "id": "vanta.pet",
+    "name": {
+      "default": "VantaCode Desktop Pet",
+      "zh-CN": "VantaCode 桌宠"
+    },
+    "description": {
+      "default": "Official desktop companion for VantaCode on Windows: floating transparent window, per-state animation clips, draggable anywhere, speech bubbles, size and opacity adjustable. Follows the agent's real activity by reading local LLM call records. Computer use only - needs Windows and Node.js; does nothing on the phone app.",
+      "zh-CN": "VantaCode 官方电脑端桌宠：透明悬浮窗、按状态播放动画、可拖拽、气泡台词、大小与透明度可调，通过读取本地模型调用记录自动跟随 AI 干活状态。【仅电脑端使用】需要 Windows 版 VantaCode 与本机 Node.js，手机端装上不会显示桌宠。"
+    },
+    "author": "vanta",
+    "license": "GPL-3.0",
+    "version": "1.2.1",
+    "tags": [
+      "ui",
+      "integration"
+    ],
+    "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/vanta.pet_1.2.1.zip",
+    "repository": "https://github.com/Hye-steam/VantaCode-Desktop",
+    "sha256": "673fcda10959038c5daf6b87e2ffc8c07baa5220a211032ba6ae11cc5544a7c0"
+  }
 ]
