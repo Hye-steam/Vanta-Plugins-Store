@@ -743,7 +743,7 @@
         "zh-CN": "作者：秋天。星池 Responses 专用网关：Chat 协议转换、客户端请求头档位、并行工具映射、历史折叠、加密配置和请求监控。默认端口19861，端口占用自动顺延并保存；提供商连接地址需在设置中核对。"
       },
       "repository": "https://github.com/chenjing1855/xingchi-relay-plugin",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "license": "MIT",
       "author": "qiutian",
       "homepage": "https://github.com/chenjing1855/xingchi-relay-plugin",
@@ -752,7 +752,7 @@
         "integration",
         "ui"
       ],
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/qiutian.xingchi-relay_0.1.4.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/qiutian.xingchi-relay_0.1.5.zip"
     },
     {
       "id": "qiutian.limit-fallback",
@@ -1303,7 +1303,7 @@
         "integration"
       ],
       "version": "1.7.39",
-      "min_plugin_api_version": "1.0.0",
+      "min_plugin_api_version": "1.10.0",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/qwq416.teamwork_1.7.39.zip"
     },
     {
@@ -1396,6 +1396,28 @@
       "version": "1.0.0",
       "min_plugin_api_version": "1.0.0",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mo-557.container-space-manager_1.0.0.zip"
+    },
+    {
+      "id": "mi.design-studio",
+      "name": {
+        "default": "Design Studio",
+        "zh-CN": "设计工作台"
+      },
+      "description": {
+        "default": "Create designs in your AiCode chat, open HTML screens, review and export designs on your phone.",
+        "zh-CN": "在 AiCode 内置浏览器打开手机设计工作台，试用本地网页、点选编辑、对照聊天并导出副本。工作台由本机服务连接，支持手动停止。"
+      },
+      "author": "mi",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "logo": "https://raw.githubusercontent.com/1014411313/spoof-proxy/design-studio-v1.0.8/design-studio/icons/design-studio.png",
+      "tags": [
+        "ui",
+        "tool",
+        "skill"
+      ],
+      "version": "1.2.76",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.2.76.zip"
     },
     {
       "id": "vanta.niang",
