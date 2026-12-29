@@ -1164,9 +1164,9 @@
         "tool",
         "ui"
       ],
-      "version": "1.4.6",
+      "version": "1.4.7",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.6.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.7.zip"
     },
     {
       "id": "lcs.skill-market",
@@ -1303,7 +1303,7 @@
         "integration"
       ],
       "version": "1.7.40",
-      "min_plugin_api_version": "1.10.0",
+      "min_plugin_api_version": "1.1.0",
       "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/qwq416.teamwork_1.7.40.zip"
     },
     {
