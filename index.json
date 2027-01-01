@@ -705,8 +705,8 @@
         "provider",
         "integration"
       ],
-      "version": "1.2.102",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.2.102.zip"
+      "version": "1.3.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.3.0.zip"
     },
     {
       "id": "local.relay-spoof",
@@ -793,8 +793,8 @@
         "tool",
         "skill"
       ],
-      "version": "1.2.102",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.2.102.zip"
+      "version": "1.3.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.3.0.zip"
     },
     {
       "id": "jieapi.kilo-gateway",
@@ -1163,9 +1163,9 @@
         "tool",
         "ui"
       ],
-      "version": "1.4.7",
+      "version": "1.4.8",
       "min_plugin_api_version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.7.zip"
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/lianghuan2191-hub.checkin-gateway_1.4.8.zip"
     },
     {
       "id": "lcs.skill-market",
@@ -1415,8 +1415,8 @@
         "tool",
         "skill"
       ],
-      "version": "1.2.102",
-      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.2.102.zip"
+      "version": "1.3.0",
+      "package_url": "https://raw.githubusercontent.com/Hye-steam/Vanta-Plugins-Store/main/packages/mi.spoof-proxy_1.3.0.zip"
     },
     {
       "id": "jieapi.kotlin-kit",
